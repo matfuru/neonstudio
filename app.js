@@ -3,6 +3,37 @@
    ========================================================================== */
 
 const CASE_STUDIES = {
+  fourfloor: {
+    id: 'fourfloor',
+    client: 'Fourfloor (eget produkt)',
+    year: '2026',
+    role: 'Gründer, produktdesigner og utvikler',
+    title: 'Fourfloor: app som varsler når DJ-ene dine spiller og viser billigste billett',
+    summary:
+      'En gratis app for deg som går ut for å høre elektronisk musikk. Følg DJ-ene du liker, få beskjed når de spiller og se prisene fra alle billettselgerne side om side. Appen er designet og bygget med Claude, og den ligger i App Store og Google Play.',
+    challenge:
+      'Datoene til DJ-er og festivaler ligger spredt på klubbsider, billettsider og sosiale medier. Mange hører om kvelden først når billettene er utsolgt. Samme kveld selges ofte av flere billettselgere til ulik pris, og det er tungvint å sammenligne dem. Eksisterende apper samler mye data om brukerne og sender varsler de ikke har bedt om.',
+    solution:
+      'Jeg designet og bygget appen fra idé til lansering, med Claude som design- og utviklingspartner. Appen samler kveldene på ett sted, varsler når en artist du følger får en ny dato eller presalget starter, og viser billettene med den billigste først. Appen er bygget i Expo og React Native og bruker Supabase til database og innlogging, Firebase til varsler og Resend til e-post. Nettsiden fourfloor.app ligger på Cloudflare, og koden på GitHub. Google Search Console og Bing Webmaster Tools sørger for at nettsiden blir funnet i søk. I tillegg bygde jeg et adminpanel der jeg kan legge inn informasjon manuelt og godkjenne eller slette innhold før det vises i appen.',
+    result:
+      'Fourfloor er lansert i App Store og Google Play, på norsk og engelsk. Appen er gratis, viser over 200 artister og dekker Oslo, Berlin, Barcelona og Ibiza. Den fungerer med VoiceOver og større tekst, sender aldri varsler mellom kl. 23 og 08, og selger aldri brukernes data.',
+    deliverables: [
+      'Konsept, produktstrategi og navn',
+      'Visuell identitet, logo, app-ikon og butikkgrafikk',
+      'UX/UI-design og universell utforming (VoiceOver og større tekst)',
+      'Mobilapp for iOS og Android, bygget med Expo og Claude',
+      'Adminpanel for å legge inn, godkjenne og slette innhold',
+      'Nettside med søkemotoroptimalisering (fourfloor.app)',
+      'Butikktekster, skjermbilder og publisering i App Store og Google Play'
+    ],
+    tags: ['Produktutvikling', 'UX/UI', 'AI-assistert utvikling', 'Visuell identitet', 'Mobilapp'],
+    images: [
+      { src: 'assets/images/fourfloor-oversikt.jpg', alt: 'Fourfloor-appen: forsiden med kvelder fra artister du følger, en kveld med billettpriser og varsler' },
+      { src: 'assets/images/fourfloor-priser.jpg', alt: 'Samme kveld, ulik pris: billettselgerne side om side med den billigste først, og Utforsk med byer og sjangre' },
+      { src: 'assets/images/fourfloor-varsler.jpg', alt: 'Biblioteket med artister og festivaler du følger, og varsler om prisfall, nye datoer og presalg' },
+      { src: 'assets/images/fourfloor-merkevare.jpg', alt: 'Fourfloor-logoen og app-ikonet' }
+    ]
+  },
   digdir: {
     id: 'digdir',
     client: 'Digitaliseringsdirektoratet (Digdir)',
@@ -172,7 +203,7 @@ const CASE_STUDIES = {
   }
 };
 
-const PROJECT_ORDER = ['digdir', 'around', 'skatteetaten', 'itc', 'vegvesen', 'gapper'];
+const PROJECT_ORDER = ['fourfloor', 'digdir', 'around', 'skatteetaten', 'itc', 'vegvesen', 'gapper'];
 
 /* --------------------------------------------------------------------------
    1. ROUTING & PARSING
