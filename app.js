@@ -67,7 +67,7 @@ const CASE_STUDIES = {
   around: {
     id: 'around',
     client: 'Around',
-    year: '2025 – d.d.',
+    year: 'feb. 2026 – d.d.',
     role: 'Konseptutvikler & digital produktdesigner',
     title: 'Design og AI drevet utvikling av smart kommunikasjonsplattform',
     summary:
