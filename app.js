@@ -12,7 +12,7 @@ const CASE_STUDIES = {
     summary:
       'En gratis app for deg som går ut for å høre elektronisk musikk. Følg DJ-ene du liker, få beskjed når de spiller og se prisene fra alle billettselgerne side om side. Appen er designet og bygget med Claude, og den ligger i App Store og Google Play.',
     challenge:
-      'Datoene til DJ-er og festivaler ligger spredt på klubbsider, billettsider og sosiale medier. Mange hører om kvelden først når billettene er utsolgt. Samme kveld selges ofte av flere billettselgere til ulik pris, og det er tungvint å sammenligne dem. Eksisterende apper samler mye data om brukerne og sender varsler de ikke har bedt om.',
+      'Datoene til DJ-er og festivaler ligger spredt på klubbsider, billettsider og sosiale medier. Mange hører om kvelden først når billettene er utsolgt. Samme kveld selges ofte av flere billettselgere til ulik pris, og det er tungvint å sammenligne dem.',
     solution:
       'Jeg designet og bygget appen fra idé til lansering, med Claude som design- og utviklingspartner. Appen samler kveldene på ett sted, varsler når en artist du følger får en ny dato eller presalget starter, og viser billettene med den billigste først. Appen er bygget i Expo og React Native og bruker Supabase til database og innlogging, Firebase til varsler og Resend til e-post. Nettsiden fourfloor.app ligger på Cloudflare, og koden på GitHub. Google Search Console og Bing Webmaster Tools sørger for at nettsiden blir funnet i søk. I tillegg bygde jeg et adminpanel der jeg kan legge inn informasjon manuelt og godkjenne eller slette innhold før det vises i appen.',
     result:
