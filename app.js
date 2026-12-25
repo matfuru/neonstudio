@@ -14,7 +14,7 @@ const CASE_STUDIES = {
     challenge:
       'Datoene til DJ-er og festivaler ligger spredt på klubbsider, billettsider og sosiale medier. Mange hører om kvelden først når billettene er utsolgt. Samme kveld selges ofte av flere billettselgere til ulik pris, og det er tungvint å sammenligne dem.',
     solution:
-      'Jeg designet og bygget appen fra idé til lansering, med Claude som design- og utviklingspartner. Appen samler kveldene på ett sted, varsler når en artist du følger får en ny dato eller presalget starter, og viser billettene med den billigste først. Appen er bygget i Expo og React Native og bruker Supabase til database og innlogging, Firebase til varsler og Resend til e-post. Nettsiden fourfloor.app ligger på Cloudflare, og koden på GitHub. Google Search Console og Bing Webmaster Tools sørger for at nettsiden blir funnet i søk. I tillegg bygde jeg et adminpanel der jeg kan legge inn informasjon manuelt og godkjenne eller slette innhold før det vises i appen.',
+      'Jeg designet og bygget appen fra idé til lansering, med Claude som design- og utviklingspartner. Appen samler kveldene på ett sted, varsler når en artist du følger, får en ny dato eller presalget starter, og viser billettene med den billigste først. Appen er bygget i Expo og React Native og bruker Supabase til database og innlogging, Firebase til varsler og Resend til e-post. Nettsiden fourfloor.app ligger på Cloudflare, og koden på GitHub. Google Search Console og Bing Webmaster Tools sørger for at nettsiden blir funnet i søk. I tillegg bygde jeg et adminpanel der jeg kan legge inn informasjon manuelt og godkjenne eller slette innhold før det vises i appen.',
     result:
       'Fourfloor er lansert i App Store og Google Play, på norsk og engelsk. Appen er gratis, viser over 200 artister og dekker Oslo, Berlin, Barcelona og Ibiza. Den fungerer med VoiceOver og større tekst, sender aldri varsler mellom kl. 23 og 08, og selger aldri brukernes data.',
     deliverables: [
@@ -69,13 +69,13 @@ const CASE_STUDIES = {
     client: 'Around',
     year: 'feb. 2026 – d.d.',
     role: 'Konseptutvikler & digital produktdesigner',
-    title: 'Design og AI drevet utvikling av smart kommunikasjonsplattform',
+    title: 'Design og AI-drevet utvikling av smart kommunikasjonsplattform',
     summary:
       'Fra idé og visuell identitet til interaktiv prototype og fungerende MVP for en rolig, personvernvennlig gruppechattjeneste uten støy og algoritmer.',
     challenge:
       'Tradisjonelle sosiale plattformer preges av støy, algoritmestyrte feeds og omfattende datainnsamling. Målet med Around var å skape et trygt, inkluderende digitalt rom for nære relasjoner og grupper med høy grad av tillit og personvern.',
     solution:
-      'Utviklet konsept, visuell identitet, språkprofil og mikrotekster med fokus på ro, tillit og universell utforming. Brukte Figma Make til interaktiv prototyping på tvers av flater, lanserte nettsiden aroundroom.com via Figma Sites, og bygget en fungerende MVP ved hjelp av AI agenter i Antigravity.',
+      'Utviklet konsept, visuell identitet, språkprofil og mikrotekster med fokus på ro, tillit og universell utforming. Brukte Figma Make til interaktiv prototyping på tvers av flater, lanserte nettsiden aroundroom.com via Figma Sites, og bygget en fungerende MVP ved hjelp av AI-agenter i Antigravity.',
     result:
       'Lansert nettside med ventelistefunksjonalitet og en fungerende MVP som brukertestes kontinuerlig med svært gode tilbakemeldinger på både brukervennlighet og atmosfære.',
     deliverables: [
@@ -84,12 +84,12 @@ const CASE_STUDIES = {
       'UX/UI-design og universell utforming',
       'Interaktiv prototyping i Figma Make',
       'Nettside (aroundroom.com) publisert i Figma Sites',
-      'MVP utviklet med AI agenter i Antigravity'
+      'MVP utviklet med AI-agenter i Antigravity'
     ],
-    tags: ['Produktutvikling', 'UX/UI', 'AI assistert MVP', 'Visuell identitet', 'Figma Make'],
+    tags: ['Produktutvikling', 'UX/UI', 'AI-assistert MVP', 'Visuell identitet', 'Figma Make'],
     images: [
-      { src: 'assets/images/around-mobile.jpg', alt: 'Around mobilapp i bruk' },
-      { src: 'assets/images/around-laptop.jpg', alt: 'Around nettside aroundroom.com på laptop' }
+      { src: 'assets/images/around-mobile.jpg', alt: 'Around-appen i bruk på mobil' },
+      { src: 'assets/images/around-laptop.jpg', alt: 'Nettsiden til Around, aroundroom.com, på laptop' }
     ]
   },
   skatteetaten: {
@@ -99,7 +99,7 @@ const CASE_STUDIES = {
     role: 'Interaksjonsdesigner / innholdsdesigner',
     title: 'Redesign og informasjonsarkitektur for 29 intranettsider',
     summary:
-      'Helhetlig forbedring av navigasjon, innholdsstruktur og brukeropplevelse på interne kompetanse og SharePoint-områder.',
+      'Helhetlig forbedring av navigasjon, innholdsstruktur og brukeropplevelse på interne kompetanse- og SharePoint-områder.',
     challenge:
       'Ansatte i Skatteetaten hadde behov for mer oversiktlig navigasjon, tydeligere klarspråk og raskere tilgang til verktøy og faglig informasjon innenfor rammene av etatens eksisterende SharePoint-plattform.',
     solution:
@@ -115,8 +115,8 @@ const CASE_STUDIES = {
     ],
     tags: ['Offentlig sektor', 'Interaksjonsdesign', 'Innholdsdesign', 'Informasjonsarkitektur', 'Brukertesting'],
     images: [
-      { src: 'assets/images/skatteetaten-intranett.jpg', alt: 'Skatteetaten — Kunnskaps og metodeportal på intranett' },
-      { src: 'assets/images/skatteetaten-dap.jpg', alt: 'Skatteetaten — Data og analyseplattformen (DAP)' }
+      { src: 'assets/images/skatteetaten-intranett.jpg', alt: 'Skatteetaten — Kunnskaps- og metodeportal på intranett' },
+      { src: 'assets/images/skatteetaten-dap.jpg', alt: 'Skatteetaten — Data- og analyseplattformen (DAP)' }
     ]
   },
   itc: {
@@ -130,7 +130,7 @@ const CASE_STUDIES = {
     challenge:
       'Itc ønsket å fornye sin visuelle identitet og digitale tilstedeværelse slik at merkevaren gjenspeiler selskapets unike posisjon: fleksibiliteten til et lite selskap kombinert med gjennomføringsevnen til et stort konsulenthus.',
     solution:
-      'Gjennomførte dybdeintervjuer med ansatte, analyserte funn og utviklet en komplett ny visuell identitet, ny hjemmeside og ny brukervennlig intranettside. Utformet retningslinjer, malverk, kontorbranding ved flytting til nye lokaler, samt årlig LinkedIn og employer branding-strategi.',
+      'Gjennomførte dybdeintervjuer med ansatte, analyserte funn og utviklet en komplett ny visuell identitet, ny hjemmeside og ny brukervennlig intranettside. Utformet retningslinjer, malverk, kontorbranding ved flytting til nye lokaler, samt årlig LinkedIn- og employer branding-strategi.',
     result:
       'En helhetlig og varm merkevareprofil som ble svært positivt mottatt av både ansatte, konsulenter og kunder, samt styrket synlighet og internkultur.',
     deliverables: [
@@ -142,8 +142,8 @@ const CASE_STUDIES = {
     ],
     tags: ['Merkevarebygging', 'Visuell identitet', 'UX/UI', 'Innsikt', 'Employer branding'],
     images: [
-      { src: 'assets/images/itc-web.jpg', alt: 'Itc ny nettside på laptop' },
-      { src: 'assets/images/itc-brand.jpg', alt: 'Itc visuell identitet og visittkort' }
+      { src: 'assets/images/itc-web.jpg', alt: 'Den nye nettsiden til Itc på laptop' },
+      { src: 'assets/images/itc-brand.jpg', alt: 'Visuell identitet og visittkort for Itc' }
     ]
   },
   vegvesen: {
@@ -163,12 +163,12 @@ const CASE_STUDIES = {
     deliverables: [
       'Logo, visuell identitet og brand guidelines',
       'Figma-skisser for brukervennlig registreringsskjema (UU)',
-      'PowerPoint, Word, Keynote og Figma-maler',
+      'PowerPoint-, Word-, Keynote- og Figma-maler',
       'Illustrasjoner og Teams-bakgrunner'
     ],
     tags: ['Offentlig sektor', 'Merkevarebygging', 'Skjemadesign', 'Universell utforming'],
     images: [
-      { src: 'assets/images/vegvesen-logo.jpg', alt: 'Statens vegvesen skyplattform logo' },
+      { src: 'assets/images/vegvesen-logo.jpg', alt: 'Logo for skyplattformen til Statens vegvesen' },
       { src: 'assets/images/vegvesen-laptop.jpg', alt: 'Profilering og merkevareelementer for skyplattform' }
     ]
   },
@@ -177,7 +177,7 @@ const CASE_STUDIES = {
     client: 'Gapper & Ultra Training Inc.',
     year: '2020 – 2025',
     role: 'Interaksjonsdesigner og digital produktdesigner',
-    title: 'Digitale booking og treningsplattformer',
+    title: 'Digitale booking- og treningsplattformer',
     summary:
       'Produktdesign, visuell identitet og brukergrensesnitt for skalerbare markedsplasser innen booking og personlig trening.',
     challenge:
@@ -188,17 +188,17 @@ const CASE_STUDIES = {
       'Solide produktkonsepter og prototyper kontinuerlig raffinert gjennom tilbakemeldinger fra pilotkunder og sluttbrukere.',
     deliverables: [
       'Produktdesign og designprosess',
-      'UX/UI-design for web, mobilapp og Apple TV / Smart-TV',
+      'UX/UI-design for web, mobilapp og Apple TV / smart-TV',
       'Designsystem og universell utforming',
       'Visuell identitet, logo, fargepalett og presentasjonsmateriell',
       'Forretningsutvikling, personas og markedsføringsmateriell'
     ],
     tags: ['Produktutvikling', 'Produktdesign', 'UX/UI', 'Designsystem', 'Visuell identitet'],
     images: [
-      { src: 'assets/images/gapper-desktop.jpg', alt: 'Gapper bookingplattform på desktop' },
-      { src: 'assets/images/ultra-laptop.jpg', alt: 'Ultra Training plattform på laptop' },
-      { src: 'assets/images/ultra-phones.jpg', alt: 'Ultra Training mobilskjermer' },
-      { src: 'assets/images/ultra-tv.jpg', alt: 'Ultra Training TV-app konsept' }
+      { src: 'assets/images/gapper-desktop.jpg', alt: 'Bookingplattformen Gapper på desktop' },
+      { src: 'assets/images/ultra-laptop.jpg', alt: 'Ultra Training-plattformen på laptop' },
+      { src: 'assets/images/ultra-phones.jpg', alt: 'Mobilskjermer fra Ultra Training' },
+      { src: 'assets/images/ultra-tv.jpg', alt: 'Konsept for TV-appen til Ultra Training' }
     ]
   }
 };
